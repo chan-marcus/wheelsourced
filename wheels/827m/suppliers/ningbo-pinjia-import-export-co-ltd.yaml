@@ -96,32 +96,52 @@ from_listing:
   dispute_rate: 2.7%
 from_quote:
   price_per_wheel_1set: null
-  price_per_wheel_4set: null
-  forging_process: null
-  piece_count: null
-  cert_document: null
-  freight_cif_usd: null
-  manufacturing_time: null
-  shipping_time: null
-  is_manufacturer: null
+  price_per_wheel_4set: 1330
+  forging_process: forged, 13,000 tons, 6061-T6
+  piece_count:
+  - monoblock
+  - 2-piece
+  - 3-piece
+  cert_document: claimed without document
+  freight_cif_usd: 570
+  manufacturing_time: 20-25 days
+  shipping_time: 25 days
+  is_manufacturer: true
   cnc_inhouse: null
   heat_treat: null
   payment_terms: null
   defect_policy: null
-  size_chart: null
+  size_chart: 26-inch, 28-inch, 30-inch
   weight_kg: null
   load_rating_kg: null
-  forged_confirmed: null
+  forged_confirmed: true
   quote_construction: null
-  certs_claimed: null
+  certs_claimed:
+  - DOT
+  - JWL
   landed_total_usd: null
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: null
-  questions_answered: null
+  reply_received: '2026-11-14'
+  questions_answered: 8/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
+  first_reply: '2026-11-14'
+  reply_count: 1
+  reply_notes:
+  - '2026-11-14: 1330 USD is for 4 wheels, excluding shipping. Supplier mentions capability
+    to make monoblock, multi-piece, center lock, and beadlock wheels but does not
+    specify which construction the quoted price is for. Shipping is DDP (Incoterms
+    2020: delivered duty paid).'
+  factory_address: Changsha, Hunan, China
+  source_notes:
+    price: 'Human 2026-11-14 00:44: 1,330 USD for four wheels excluding shipping (per
+      wheel derived). Sea freight 570 USD, DDP, about 25 days after shipment. Production
+      20-25 days from drawing confirmation.'
+    is_manufacturer: 'Human: ''a company integrating industry and trade; we have our
+      own factory and design team. Located in Changsha, Hunan.'' Recorded as having
+      a factory. Their listing address differs (Ningbo).'
 flags:
-- constructions offered not confirmed
+- cert claimed, no document

@@ -95,20 +95,20 @@ from_listing:
 from_quote:
   price_per_wheel_1set: 175
   price_per_wheel_4set: 700
-  forging_process: forged aluminum alloy 6061
+  forging_process: 6061 aluminum alloy, T6 heat treatment
   piece_count:
   - monoblock
   - 2-piece
   - 3-piece
-  cert_document: null
+  cert_document: provided
   freight_cif_usd: 293
   manufacturing_time: 30-40 days
   shipping_time: 30-40 days
-  is_manufacturer: null
-  cnc_inhouse: null
-  heat_treat: null
-  payment_terms: null
-  defect_policy: null
+  is_manufacturer: false
+  cnc_inhouse: true
+  heat_treat: T6 heat treatment
+  payment_terms: 50% prepayment, 50% before shipment
+  defect_policy: returns and refunds within 30 days after receipt; 5-year warranty
   size_chart: null
   weight_kg: null
   load_rating_kg: null
@@ -116,21 +116,19 @@ from_quote:
   quote_construction: null
   certs_claimed:
   - DOT
-  - JWL
   - VIA
-  - TUV
-  - CE
+  - IATF 16949
   landed_total_usd: null
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-12'
-  reply_received: '2026-11-12'
-  questions_answered: 7/13
+  reply_received: '2026-11-13'
+  questions_answered: 13/13
   rfq_first_sent: '2026-11-12'
   rfq_round: 1
   ref_spec: 18x9.5J ET+22 5x114.3 monoblock
   first_reply: '2026-11-12'
-  reply_count: 2
+  reply_count: 3
   reply_notes:
   - '2026-11-12: No pricing provided. Supplier claims certifications (JWL, VIA, DOT,
     TÜV, CE) but does not offer or attach documents. Forging process stated without
@@ -139,18 +137,20 @@ meta:
     30-40 days production, shipping to Los Angeles 293 USD including customs clearance,
     insurance and tax, 30-40 days by sea. Stated total 993 USD is the sum of wheels
     and shipping.'
+  - '2026-11-13: Trading company with cooperative factories. No pricing provided.
+    Documents (IATF 16949, VIA, DOT certificates) attached. CNC machining in-house.
+    Design drawings provided within 3 working days of order.'
   source_notes:
     forging_process: 'Human quote 2026-11-12 17:17: ''Forged aluminum alloy 6061 material''.
       This replaces the longer auto-reply wording.'
     piece_count: From the seller-side auto-reply (sparkle) bubbles of 2026-11-12,
       not a human message. Entered on Marcus's instruction 2026-11-12.
-    certs_claimed: From the seller-side auto-reply (sparkle) bubbles of 2026-11-12,
-      not a human message. Entered on Marcus's instruction 2026-11-12. Copies are
-      issued per batch and none was sent, so cert_document is left empty.
+    certs_claimed: Human 2026-11-13 18:10 sent IATF 16949, VIA and DOT PDFs. JWL,
+      TUV and CE came only from earlier auto-reply lines and are dropped.
     forged_confirmed: From the seller-side auto-reply (sparkle) bubbles of 2026-11-12,
       not a human message. Entered on Marcus's instruction 2026-11-12.
-    is_manufacturer: The auto-reply called them a trading company; their listing says
-      manufacturer plus trading. Left empty until a human answers.
+    is_manufacturer: 'Human message 2026-11-13 18:09: ''we are a trading company with
+      our own cooperative factories''. Recorded as not the factory.'
     price: Human quote 2026-11-12 17:17 (Bolida, serena wang). The message does not
       name a construction, so quote_construction is left empty rather than guessed.
       Their listing is a monoblock.
@@ -159,4 +159,14 @@ meta:
       USD is wheels plus freight, not stored as an all-in figure.'
     manufacturing_time: 'Human quote 2026-11-12: production 30-40 days.'
     shipping_time: 'Human quote 2026-11-12: ocean shipping 30-40 days.'
-flags: []
+    cnc_inhouse: 'Human 18:12: ''All wheels are processed by our own factory''s CNC''.
+      Taken at face value, though it sits oddly beside ''trading company with cooperative
+      factories''.'
+    cert_document: 'Three PDFs sent in chat on 2026-11-13 18:10: IATF 16949, VIA,
+      DOT. Not opened by us.'
+    heat_treat: 'Human 18:12: 6061 aluminium, T6 heat treatment.'
+    payment_terms: 'Human 18:12: 50% prepayment, balance before shipment.'
+    defect_policy: 'Human 18:12: returns and refunds within 30 days of receipt, 5-year
+      warranty.'
+flags:
+- forging process not actually described

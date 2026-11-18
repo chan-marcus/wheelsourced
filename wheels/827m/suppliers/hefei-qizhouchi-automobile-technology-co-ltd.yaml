@@ -59,7 +59,7 @@ from_quote:
   - 3-piece
   cert_document: claimed without document
   freight_cif_usd: 280
-  manufacturing_time: null
+  manufacturing_time: 20-25 days
   shipping_time: null
   is_manufacturer: null
   cnc_inhouse: null
@@ -78,15 +78,17 @@ meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
   reply_received: '2026-11-13'
-  questions_answered: 5/13
+  questions_answered: 6/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-13'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-13: Price stated as per wheel for 20-inch custom piece; shipping cost
     includes customs clearance, taxes, and delivery'
+  - '2026-11-13: Supplier mentions one-piece (monoblock) capability; states production
+    time is 20-25 days and design drawing provided for confirmation before production.'
   source_notes:
     price: 'Human message 2026-11-13 20:48: ''The price for a 20-inch custom piece
       is 225 USD each.'' Per wheel, set of 4 derived by the site. Construction not

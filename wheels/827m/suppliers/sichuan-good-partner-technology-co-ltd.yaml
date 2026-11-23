@@ -80,15 +80,18 @@ from_listing:
   transit_time: Est. 17-24 days
   dispute_rate: 1.8%
 from_quote:
-  price_per_wheel_1set: null
-  price_per_wheel_4set: null
-  forging_process: null
-  piece_count: null
-  cert_document: null
-  freight_cif_usd: null
-  manufacturing_time: null
-  shipping_time: null
-  is_manufacturer: null
+  price_per_wheel_1set: 263
+  price_per_wheel_4set: 1052
+  forging_process: monoblock one-piece forged, 6061-T6, 12000-ton press
+  piece_count:
+  - monoblock
+  - 2-piece
+  - 3-piece
+  cert_document: claimed without document
+  freight_cif_usd: 303
+  manufacturing_time: around 25 working days
+  shipping_time: 18 days sea to Long Beach port, plus local delivery after port clearance
+  is_manufacturer: true
   cnc_inhouse: null
   heat_treat: null
   payment_terms: null
@@ -96,17 +99,56 @@ from_quote:
   size_chart: null
   weight_kg: null
   load_rating_kg: null
-  forged_confirmed: null
-  quote_construction: null
-  certs_claimed: null
+  forged_confirmed: true
+  quote_construction: monoblock
+  certs_claimed:
+  - DOT
+  - JWL
+  - VIA
   landed_total_usd: null
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: null
-  questions_answered: null
+  reply_received: '2026-11-13'
+  questions_answered: 9/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
+  first_reply: '2026-11-23'
+  reply_count: 2
+  reply_notes:
+  - '2026-11-23: All-in price of 1355 USD includes wheels (1052 USD) and shipping
+    (303 USD) for 4-wheel set; additional local delivery time after port clearance
+    not quantified'
+  - '2026-11-13: Single wheel price $263 includes $15 center cap and $5 bronze finish
+    charge. Shipping cost $303 covers duty, tariffs and port fees. Certifications
+    promised upon order confirmation, not currently provided. Also offers flow-formed
+    construction as budget alternative.'
+  source_notes:
+    price: 'Human message 2026-11-13 20:54: single wheel $263 (243 base + 15 centre
+      cap + 5 bronze finish), set of 4 $1,052; shipping $303 ''separate, wheel price
+      NOT included'', ''This rate covers duty, tariffs and port fees''; 20:58 ''Your
+      total cost is 1052+303=1355''. The 1,355 total is their sum, so not stored as
+      an all-in figure. Landed is derived. This message sat in the chat unread by
+      us from 11-13 until 11-23 (it did not show in the chat view that was reviewed
+      on 11-17).'
+    cert_document: 'Human: DOT, JWL and VIA; ''We can share the certification documents
+      once the order is confirmed.'' Withheld until an order, so recorded as claimed
+      without a document.'
+    is_manufacturer: 'Human 20:54: ''We are the direct manufacturer, not a trading
+      company. We own 7 factories in total: 3 in Hebei, 2 in Zhejiang, 1 in Jiangsu
+      and 1 in Shandong province. I can share the full factory address upon request.''
+      Their listing says manufacturer+trading.'
+    manufacturing_time: 'Human: ''Production time: around 25 working days.'''
+    forging_process: 'Human 20:54: monoblock one-piece forged, 6061-T6, forged under
+      a 12000-ton press. They also offer flow-formed wheels as a separate cheaper
+      option; that is not what was quoted, and is noted here rather than in the process
+      field so it cannot read as a flow-formed accusation.'
+    shipping_time: 'Human: ''Hede Clipper service... 18 days to arrive at Long Beach
+      Port, California''; ''Additional local delivery time to your address after port
+      clearance'' is not quantified.'
+  factory_address: '7 factories total: 3 in Hebei, 2 in Zhejiang, 1 in Jiangsu, 1
+    in Shandong province, China; full address available upon request'
 flags:
-- constructions offered not confirmed
+- cert claimed, no document
+- claims factory, profile says trading

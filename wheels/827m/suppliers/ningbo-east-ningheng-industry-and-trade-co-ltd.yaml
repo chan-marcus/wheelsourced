@@ -75,12 +75,13 @@ from_listing:
   transit_time: Est. 17-24 days
   dispute_rate: 0.3%
 from_quote:
-  price_per_wheel_1set: null
-  price_per_wheel_4set: null
+  price_per_wheel_1set: 265
+  price_per_wheel_4set: 1060
   forging_process: 6061 aluminum alloy, custom forged
-  piece_count: null
+  piece_count:
+  - monoblock
   cert_document: provided
-  freight_cif_usd: null
+  freight_cif_usd: 391
   manufacturing_time: null
   shipping_time: null
   is_manufacturer: null
@@ -92,24 +93,28 @@ from_quote:
   weight_kg: null
   load_rating_kg: null
   forged_confirmed: true
-  quote_construction: null
+  quote_construction: monoblock
   certs_claimed:
   - DOT
   landed_total_usd: null
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: '2026-11-13'
-  questions_answered: 2/13
+  reply_received: '2026-11-23'
+  questions_answered: 6/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-13'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-13: Supplier claims forged 6061 aluminum alloy wheels with customization
     capability; DOT certification document provided; no pricing, construction type,
     or technical specifications given'
+  - '2026-11-23: Human sent a spec block: monoblock 20x10.5J ET+22, 5x112, CB 66.6,
+    satin bronze. 265 USD each, 1060 USD for 4, fast sea shipping 391 USD door-to-door
+    including customs duties. No lead time, factory answer or certificate detail.
+    Asked us whether we need the same color and center cap.'
   source_notes:
     cert_document: Human sent a PDF 2026-11-13 21:17 called 'Dongyu Ningheng_Authorized...'
       and described it as their DOT certification document for the 6061 alloy. We
@@ -117,5 +122,8 @@ meta:
     is_manufacturer: Not stated by the vendor (parser had inferred true). Listing
       says manufacturer+trading. They have not yet answered price, shipping, lead
       time or factory.
-flags:
-- constructions offered not confirmed
+    price: 'Human 2026-11-23 17:01: ''20 inch monoblock 265 USD each'', ''4 wheels
+      cost 1060 USD'', ''fast sea shipping cost 391 USD, door-to-door including customs
+      duties''. They also wrote ''The total price is 1451 USD'', which is just 1060+391,
+      so it is not stored as an all-in figure (parts were quoted separately).'
+flags: []

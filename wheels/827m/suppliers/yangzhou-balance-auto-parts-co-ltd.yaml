@@ -86,10 +86,11 @@ from_quote:
   manufacturing_time: 35-45 working days after drawing confirmation
   shipping_time: 30-40 days
   is_manufacturer: true
-  cnc_inhouse: null
-  heat_treat: null
+  cnc_inhouse: true
+  heat_treat: 6061-T6
   payment_terms: 50% deposit upon order placement, 50% due before shipment
-  defect_policy: null
+  defect_policy: Full refund if wheel rims are damaged due to shipping issues or losses
+    caused by supplier
   size_chart: null
   weight_kg: null
   load_rating_kg: null
@@ -100,18 +101,20 @@ from_quote:
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: '2026-11-13'
-  questions_answered: 10/13
+  reply_received: '2026-11-23'
+  questions_answered: 13/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-13'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-13: Supplier claims certifications available on company homepage but
     none named; stated prices are for 20-inch wheels; total price given as 1380 USD
     (wheels + shipping) plus ~100 USD tax; design fee 100 USD if cancelled after drawing
     completion; custom drawings 5 working days after deposit.'
+  - '2026-11-23: Answers to our follow-ups: own factory and working inside it; 6061-T6;
+    full refund if wheels are damaged by shipping or by their fault.'
   factory_address: Nanjing, Jiangsu Province, China
   source_notes:
     price: 'Human 2026-11-13 20:53: 260 USD per piece, 1,040 USD for 4 (20-inch).
@@ -122,5 +125,10 @@ meta:
       and trade integrated company.'' Recorded as having a factory.'
     manufacturing_time: 'From the vendor''s order-terms image: production 35-45 working
       days after drawing confirmation; sea transit to US ports 30-40 days.'
+    cnc_inhouse: Human 2026-11-23 17:56 answered the CNC question with 'We have our
+      own factory, and we are currently working inside the factory.' Taken as in-house;
+      they did not say the words CNC.
+    heat_treat: Human 2026-11-23 17:56 answered the heat-treatment question with just
+      '6061-T6'.
 flags:
 - under 3 years listed

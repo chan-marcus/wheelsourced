@@ -91,7 +91,7 @@ from_listing:
 from_quote:
   price_per_wheel_1set: 250
   price_per_wheel_4set: 1000
-  forging_process: 12,000-ton high-pressure forged aluminum alloy
+  forging_process: 12,000-ton high-pressure forged, 6061-T6 aluminum alloy
   piece_count:
   - monoblock
   - 2-piece
@@ -101,10 +101,10 @@ from_quote:
   manufacturing_time: 15 days
   shipping_time: 30-45 days
   is_manufacturer: true
-  cnc_inhouse: null
-  heat_treat: null
-  payment_terms: null
-  defect_policy: null
+  cnc_inhouse: true
+  heat_treat: 6061 T6
+  payment_terms: 50% deposit
+  defect_policy: compensate according to degree of damage or reship
   size_chart: null
   weight_kg: null
   load_rating_kg: null
@@ -118,18 +118,21 @@ from_quote:
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: '2026-11-13'
-  questions_answered: 9/13
+  reply_received: '2026-11-23'
+  questions_answered: 13/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-13'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-13: Quoted 250 USD per wheel (4 x 250 = 1,000 USD, hubcaps included)
     and 280 USD DDP door-to-door shipping, total 1,280 USD (the sum). 12,000-ton forged
     aluminium, monoblock/2-piece/3-piece, JWL/VIA/DOT claimed with no certificate
     sent. Quote does not name a construction.'
+  - '2026-11-23: Numbered answers: DOT, JWL/VIA certificates; CNC in own factory;
+    6061-T6; 50% deposit; damage compensated by degree or reshipped. Sent one image
+    of a JWTC lab accreditation certificate.'
   factory_address: Anhui
   source_notes:
     price: 'Human message 2026-11-13 20:50: ''Wheels and hubcaps: 4 x $250 = $1000'',
@@ -145,6 +148,13 @@ meta:
       in Hangzhou, and the listing says manufacturer+trading in Hangzhou. The human
       answer is used; the contradiction is unresolved.'
     shipping_time: 'Human message 20:50: Shipping to Los Angeles takes 30-45 days.'
+    cert_document: 'Human 2026-11-23 17:13 said ''We have DOT, JWL/VIA certificates''
+      and sent one image: a JWTC certificate of accreditation for the test equipment
+      of a lab. It is not a DOT, JWL or VIA certificate for the wheel itself, so it
+      is not counted as the document. Marcus to judge.'
+    heat_treat: 'Human 2026-11-23 17:13 numbered answer 3 (our heat-treatment question):
+      ''All of our wheels are forged by aerospace grade aluminum 6061 T6.'' Taken
+      as T6.'
 flags:
 - cert claimed, no document
 - claims factory, profile says trading

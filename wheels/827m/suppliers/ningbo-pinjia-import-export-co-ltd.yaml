@@ -102,15 +102,16 @@ from_quote:
   - monoblock
   - 2-piece
   - 3-piece
-  cert_document: claimed without document
+  cert_document: provided
   freight_cif_usd: 570
   manufacturing_time: 20-25 days
   shipping_time: 25 days
   is_manufacturer: true
-  cnc_inhouse: null
-  heat_treat: null
-  payment_terms: null
-  defect_policy: null
+  cnc_inhouse: true
+  heat_treat: T6
+  payment_terms: 50% advance payment
+  defect_policy: Shipping insurance on every set; for obvious damage or severe out-of-roundness,
+    repaired locally or remade
   size_chart: 26-inch, 28-inch, 30-inch
   weight_kg: null
   load_rating_kg: null
@@ -119,22 +120,26 @@ from_quote:
   certs_claimed:
   - DOT
   - JWL
+  - VIA
   landed_total_usd: null
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: '2026-11-14'
-  questions_answered: 8/13
+  reply_received: '2026-11-23'
+  questions_answered: 12/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-14'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-14: 1330 USD is for 4 wheels, excluding shipping. Supplier mentions capability
     to make monoblock, multi-piece, center lock, and beadlock wheels but does not
     specify which construction the quoted price is for. Shipping is DDP (Incoterms
     2020: delivered duty paid).'
+  - '2026-11-23: Files DOT Certificate.pdf and VIA-JWL.pdf sent; design phase 24-72
+    hours; shipping includes insurance and packaging (two boxes, paper corner protectors,
+    foam edge protectors)'
   factory_address: Changsha, Hunan, China
   source_notes:
     price: 'Human 2026-11-14 00:44: 1,330 USD for four wheels excluding shipping (per
@@ -143,5 +148,6 @@ meta:
     is_manufacturer: 'Human: ''a company integrating industry and trade; we have our
       own factory and design team. Located in Changsha, Hunan.'' Recorded as having
       a factory. Their listing address differs (Ningbo).'
-flags:
-- cert claimed, no document
+    payment_terms: 'Human 2026-11-23 17:22: ''once the 50% advance payment is made,
+      we will start the design''. Balance timing not stated.'
+flags: []

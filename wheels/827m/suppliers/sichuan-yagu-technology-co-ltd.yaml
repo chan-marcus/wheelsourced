@@ -69,13 +69,13 @@ from_listing:
   dispute_rate: 1.0%
 from_quote:
   price_per_wheel_1set: null
-  price_per_wheel_4set: null
+  price_per_wheel_4set: 960
   forging_process: 10,000-ton forging, 6061-T6
   piece_count: null
-  cert_document: promised
-  freight_cif_usd: null
+  cert_document: claimed without document
+  freight_cif_usd: 315
   manufacturing_time: 15-20 days
-  shipping_time: null
+  shipping_time: 22-28 days to the US after departure
   is_manufacturer: true
   cnc_inhouse: null
   heat_treat: null
@@ -91,24 +91,37 @@ from_quote:
 meta:
   listing_seen: '2026-11-13'
   rfq_sent: '2026-11-13'
-  reply_received: '2026-11-13'
-  questions_answered: 4/13
+  reply_received: '2026-11-24'
+  questions_answered: 7/13
   rfq_first_sent: '2026-11-13'
   rfq_round: 1
   ref_spec: 20x10.5J ET+22 5x112 monoblock
   first_reply: '2026-11-13'
-  reply_count: 1
+  reply_count: 2
   reply_notes:
   - '2026-11-13: Supplier stated everything proposed is acceptable but no specific
     construction type (monoblock/2-piece/3-piece) was named. Final price pending dimension
     confirmation. Certificate promised immediately.'
+  - '2026-11-24: Human quoted 20-inch wheels 240 each, 960 for 4; BMW center caps
+    40 for 4 (separate); shipping 315 (sea, DDP); production 15-20 days; sea 22-28
+    days after departure. Sent one collage image of certificates and asked what we
+    think of the price. Vehicle question to us still open.'
   factory_address: Shandong
   source_notes:
     manufacturing_time: 'Human 2026-11-13 20:52 numbered answer 5: ''15-20 days''.
       It sat in the slot for lead time; whether it is production or total is not stated.'
-    price: 'Human: ''Final price will be provided based on the dimensions you require.''
-      No figure given yet.'
+    price: 'Human 2026-11-24 17:26: ''Price for 20-inch wheels: 240*4=960 USD'', ''BMW
+      center caps: 10*4=40 USD'', ''Shipping fee: 315 USD'', ''Total price: 960+40+315=1315
+      USD''. The 40 is for caps, an extra that other vendors may fold into the wheel
+      price, so it is NOT in the stored wheel price and the 1315 total is not stored
+      as an all-in figure. Wheel + shipping = 1275.'
     is_manufacturer: 'Human numbered answer 6: ''The factory is in Shandong.'''
+    cert_document: 'Human 2026-11-24 17:28 sent one collage image: a banner with CE,
+      VIA/JWL, DOT, VIA and ISO 9001 logos over nine certificate thumbnails (CE compliance,
+      quality management, MIIT listing, IATF 16949, JWTC lab accreditation, a material
+      test report). No DOT, JWL or VIA certificate for the wheel is among them, so
+      it is not counted as the document, and no certification is recorded as named
+      in their text.'
 flags:
 - constructions offered not confirmed
 - under 3 years listed

@@ -133,6 +133,8 @@ meta:
   - '2026-11-23: Numbered answers: DOT, JWL/VIA certificates; CNC in own factory;
     6061-T6; 50% deposit; damage compensated by degree or reshipped. Sent one image
     of a JWTC lab accreditation certificate.'
+  - '2026-11-24: Sent ''certificates for your review'': images of a MIIT manufacturer-database
+    listing for a metal supplier. No DOT/JWL/VIA certificate for the wheel.'
   factory_address: Anhui
   source_notes:
     price: 'Human message 2026-11-13 20:50: ''Wheels and hubcaps: 4 x $250 = $1000'',
@@ -151,7 +153,10 @@ meta:
     cert_document: 'Human 2026-11-23 17:13 said ''We have DOT, JWL/VIA certificates''
       and sent one image: a JWTC certificate of accreditation for the test equipment
       of a lab. It is not a DOT, JWL or VIA certificate for the wheel itself, so it
-      is not counted as the document. Marcus to judge.'
+      is not counted as the document. Marcus to judge. 2026-11-24 18:35 she sent more
+      images ''for your review'': a MIIT/CHTSA manufacturer-database listing for a
+      metal company (Shandong Juncheng Metal Technology) and, we think, a second lab
+      page. Still no DOT, JWL or VIA certificate for the wheel.'
     heat_treat: 'Human 2026-11-23 17:13 numbered answer 3 (our heat-treatment question):
       ''All of our wheels are forged by aerospace grade aluminum 6061 T6.'' Taken
       as T6.'
